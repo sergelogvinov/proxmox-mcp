@@ -9,7 +9,7 @@ require (
 	github.com/google/jsonschema-go v0.4.3
 	github.com/modelcontextprotocol/go-sdk v1.8.0
 	github.com/sergelogvinov/go-proxmox-pool v0.3.0
-	github.com/sergelogvinov/go-proxmox-rest v0.2.1
+	github.com/sergelogvinov/go-proxmox-rest v0.3.0
 	github.com/spf13/cobra v1.10.2
 	github.com/spf13/pflag v1.0.10
 	github.com/stretchr/testify v1.12.1

@@ -16,8 +16,8 @@ github.com/segmentio/encoding v0.5.4 h1:OW1VRern8Nw6ITAtwSZ7Idrl3MXCFwXHPgqESYfv
 github.com/segmentio/encoding v0.5.4/go.mod h1:HS1ZKa3kSN32ZHVZ7ZLPLXWvOVIiZtyJnO1gPH1sKt0=
 github.com/sergelogvinov/go-proxmox-pool v0.3.0 h1:apGziQ7fWMl3gR/hwy9+Hgp98ckTkuXRIAbAuWfEQRA=
 github.com/sergelogvinov/go-proxmox-pool v0.3.0/go.mod h1:LI+6k5tOgjRIin9pN41feLu9g9//D489sbL4l1IO50E=
-github.com/sergelogvinov/go-proxmox-rest v0.2.1 h1:/zwJWLnAF+XQCtiNCrouDRsRPkCFmGRMdsg+fviME/0=
-github.com/sergelogvinov/go-proxmox-rest v0.2.1/go.mod h1:hVDS9Gq86JP9bpcD1H6IAda/QXJqZvuY06UhHiXJwEk=
+github.com/sergelogvinov/go-proxmox-rest v0.3.0 h1:HIM4VizUqTeeD+6INkcgOsi9vlbNpps9RBQ2EJLfwuA=
+github.com/sergelogvinov/go-proxmox-rest v0.3.0/go.mod h1:hVDS9Gq86JP9bpcD1H6IAda/QXJqZvuY06UhHiXJwEk=
 github.com/spf13/cobra v1.10.2 h1:DMTTonx5m65Ic0GOoRY2c16WCbHxOOw6xxezuLaBpcU=
 github.com/spf13/cobra v1.10.2/go.mod h1:7C1pvHqHw5A4vrJfjNwvOdzYu0Gml16OCs2GRiTUUS4=
 github.com/spf13/pflag v1.0.9/go.mod h1:McXfInJRrz4CZXVZOBLb0bTZqETkiAhM9Iw0y3An2Bg=
