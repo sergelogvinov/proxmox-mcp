@@ -6,7 +6,7 @@ go 1.27.2
 // replace github.com/sergelogvinov/go-proxmox-pool => ../go-proxmox-pool
 
 require (
-	github.com/google/jsonschema-go v0.4.3
+	github.com/google/jsonschema-go v0.4.4
 	github.com/modelcontextprotocol/go-sdk v1.8.0
 	github.com/sergelogvinov/go-proxmox-pool v0.3.0
 	github.com/sergelogvinov/go-proxmox-rest v0.2.1
